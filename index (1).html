@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jual Beli Akun Free Fire | Pladen, Ciputat</title>
+    <!-- Menggunakan font Montserrat untuk kesan modern dan bold -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;800&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Variables untuk Tema Warna */
+        :root {
+            --bg-black: #0A0A0A;
+            --bg-section: #141414;
+            --maroon: #800000;
+            --maroon-hover: #5a0000;
+            --text-white: #f5f5f5;
+            --text-gray: #a0a0a0;
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-black);
+            color: var(--text-white);
+            line-height: 1.6;
+        }
+        h1, h2, h3 {
+            text-transform: uppercase;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(to bottom, rgba(10,10,10,0.8), rgba(10,10,10,1)), url('https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') center/cover;
+            padding: 150px 20px 100px;
+            text-align: center;
+            border-bottom: 3px solid var(--maroon);
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--text-white);
+        }
+        .hero h1 span {
+            color: var(--maroon);
+        }
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text-gray);
+            max-width: 700px;
+            margin: 0 auto 40px;
+            font-weight: 300;
+        }
+        .btn-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            background-color: var(--maroon);
+            color: var(--text-white);
+            padding: 15px 30px;
+            font-weight: 800;
+            text-transform: uppercase;
+            border-radius: 4px;
+            transition: 0.3s ease;
+            border: 1px solid var(--maroon);
+        }
+        .btn:hover {
+            background-color: var(--maroon-hover);
+            box-shadow: 0 0 15px rgba(128, 0, 0, 0.5);
+        }
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid var(--maroon);
+        }
+        .btn-outline:hover {
+            background-color: var(--maroon);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 80px 0;
+            background-color: var(--bg-black);
+            text-align: center;
+        }
+        .section-title {
+            font-size: 2.2rem;
+            margin-bottom: 50px;
+            color: var(--text-white);
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .feature-card {
+            background-color: var(--bg-section);
+            padding: 40px 20px;
+            border-top: 3px solid var(--maroon);
+            border-radius: 5px;
+        }
+        .feature-card h3 {
+            margin-bottom: 15px;
+            color: var(--maroon);
+        }
+        .feature-card p {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+        }
+
+        /* Catalog Section */
+        .catalog {
+            padding: 80px 0;
+            background-color: var(--bg-section);
+        }
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .catalog-card {
+            background-color: var(--bg-black);
+            border: 1px solid #333;
+            padding: 30px;
+            border-radius: 5px;
+            transition: 0.3s ease;
+        }
+        .catalog-card:hover {
+            border-color: var(--maroon);
+            transform: translateY(-5px);
+        }
+        .catalog-card h3 {
+            color: var(--text-white);
+            margin-bottom: 10px;
+        }
+        .price {
+            color: var(--maroon);
+            font-size: 1.2rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+        .catalog-card p {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+
+        /* Location Section */
+        .location {
+            padding: 80px 0;
+            background-color: var(--bg-black);
+            text-align: center;
+        }
+        .location p {
+            color: var(--text-gray);
+            max-width: 800px;
+            margin: 0 auto 20px;
+        }
+        .payment-methods {
+            margin-top: 30px;
+            display: inline-block;
+            text-align: left;
+            background-color: var(--bg-section);
+            padding: 20px 40px;
+            border-left: 4px solid var(--maroon);
+        }
+        .payment-methods li {
+            color: var(--text-gray);
+            margin-bottom: 10px;
+            list-style: none;
+        }
+        .payment-methods li strong {
+            color: var(--text-white);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #000;
+            padding: 60px 20px 30px;
+            text-align: center;
+            border-top: 1px solid #333;
+        }
+        footer h2 {
+            margin-bottom: 20px;
+        }
+        footer p {
+            color: var(--text-gray);
+            margin-bottom: 30px;
+        }
+        .contact-info {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+        }
+        .contact-info a {
+            color: var(--maroon);
+            font-weight: 800;
+        }
+        .copyright {
+            color: #555;
+            font-size: 0.8rem;
+            margin-top: 40px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .section-title { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <h1>TAKLUKKAN ARENA.<br><span>JADILAH SULTAN</span><br>TANPA MENGURAS KANTONG.</h1>
+            <p>Pusat jual beli akun Free Fire paling terpercaya. Dari akun smurf untuk sekadar bersenang-senang hingga akun Sultan full vault yang eksklusif. Temukan identitas barumu di medan perang sekarang.</p>
+            <div class="btn-container">
+                <a href="#katalog" class="btn">Cari Akun Impianmu</a>
+                <a href="https://wa.me/6285810983276" class="btn btn-outline" target="_blank">Jual Akun Kamu</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Eksekusi Cepat. Transaksi Aman. Harga Terbaik.</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Pilihan Tanpa Batas</h3>
+                    <p>Koleksi akun terlengkap dengan rentang harga fleksibel. Mulai dari Rp 10.000 hingga Rp 20.000.000. Kami punya segalanya untuk setiap level pemain.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Keamanan Terjamin</h3>
+                    <p>Setiap akun melewati proses pengecekan ketat. Bebas hackback, aman, dan siap digunakan untuk mendominasi leaderboard.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Transaksi Fleksibel</h3>
+                    <p>Bayar mudah secara online via QRIS, atau pilih COD (Cash on Delivery) untuk keamanan ekstra di wilayah operasi kami.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="katalog" class="catalog">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center;">Pilih Senjatamu. Tentukan Kelasmu.</h2>
+            <div class="catalog-grid">
+                <div class="catalog-card">
+                    <h3>Starter Pack</h3>
+                    <div class="price">Rp 10.000 - Rp 50.000</div>
+                    <p>Langkah awal yang sempurna. Cocok untuk pemain baru yang ingin langsung bermain tanpa repot memulai dari nol.</p>
+                </div>
+                <div class="catalog-card">
+                    <h3>Elite Tier</h3>
+                    <div class="price">Rp 50.000 - Rp 1.000.000</div>
+                    <p>Akun dengan spesifikasi menengah. Dilengkapi koleksi skin senjata pilihan dan bundle pakaian keren untuk tampil menonjol.</p>
+                </div>
+                <div class="catalog-card">
+                    <h3>Sultan / Vault Eksklusif</h3>
+                    <div class="price">Rp 1.000.000 - Rp 20.000.000</div>
+                    <p>Identitas premium untuk pemain sejati. Ratusan bundle langka, senjata evolution maksimal, dan item elit eksklusif. Tampil beda, tampil mendominasi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Payment -->
+    <section class="location">
+        <div class="container">
+            <h2 class="section-title">Transaksi Langsung, Tanpa Basa-Basi.</h2>
+            <p>Kami berbasis di <strong>Pladen, Ciputat Timur, Tangerang Selatan</strong>. Lebih suka bertemu langsung? Kami melayani transaksi COD di sekitar wilayah Ciputat Timur. Ingin proses instan? Gunakan QRIS dan akun Anda akan diserahkan dalam hitungan menit.</p>
+            
+            <ul class="payment-methods">
+                <li><strong>Online:</strong> Semua E-Wallet & M-Banking (via QRIS)</li>
+                <li><strong>Offline:</strong> Cash on Delivery (COD) khusus area Pladen & sekitarnya</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h2>SIAP BERTRANSAKSI? HUBUNGI KAMI SEKARANG.</h2>
+            <p>Jangan biarkan akun incaranmu jatuh ke tangan orang lain. Hubungi admin kami untuk ketersediaan stok.</p>
+            <div class="contact-info">
+                <div>WhatsApp / Telepon: <a href="https://wa.me/6285810983276" target="_blank">0858-1098-3276</a></div>
+                <div style="font-size: 1rem; margin-top: 10px; color: #a0a0a0;">Pladen, Ciputat Timur, Tangerang Selatan</div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Jual Beli Akun FF Ciputat. All Rights Reserved. Dominasi Arena dengan Gaya.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
